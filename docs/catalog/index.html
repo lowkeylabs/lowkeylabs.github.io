@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Work | lowkeylabs</title>
+  <meta name="description" content="Explore a selection of custom keepsakes, laser engraving, and small-batch fabrication by lowkeylabs in Richmond, Virginia.">
+  <style>
+    :root {
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #222;
+      background: #fff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.6; }
+    main {
+      width: min(100% - 3rem, 1000px);
+      margin-inline: auto;
+      padding-block: clamp(2.5rem, 8vw, 5rem);
+    }
+    header { margin-bottom: clamp(2.5rem, 8vw, 4rem); }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 10vw, 4.5rem);
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+    .tagline {
+      margin-top: 0.75rem;
+      font-size: clamp(1.1rem, 4vw, 1.35rem);
+      color: #666;
+    }
+    .intro { max-width: 700px; margin: 0 0 2.5rem; }
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 3rem;
+      row-gap: 3rem;
+    }
+    figure { margin: 0; min-width: 0; }
+    .media {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #f6f6f6;
+      overflow: hidden;
+    }
+    .media img, .media video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    figcaption { padding-top: 0.9rem; }
+    h2 { margin: 0 0 0.25rem; font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+    figcaption p { margin: 0; color: #666; font-size: 0.95rem; }
+    a { color: inherit; text-underline-offset: 0.2em; }
+    a:hover { text-decoration-thickness: 2px; }
+    .contact { margin-top: 3.5rem; max-width: 700px; }
+    .contact h2 { font-size: 1.4rem; }
+    .contact p { margin-top: 0.5rem; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #ddd;
+      color: #777;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 650px) {
+      main { width: min(100% - 1.5rem, 1000px); }
+      .catalog-grid { grid-template-columns: 1fr; row-gap: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Our Work</h1>
+      <div class="tagline">A selection of things we've designed and made.</div>
+    </header>
+
+    <p class="intro">
+      From personalized keepsakes to small-batch projects, each piece starts with
+      an idea, a story, or an occasion worth remembering. Here are a few examples
+      of our work and how it's made.
+    </p>
+
+    <div class="catalog-grid">
+      <figure>
+        <div class="media"><img src="../assets/bagged-ornament.webp" alt="Commemorative ornament presented in a velvet bag" loading="lazy" decoding="async"></div>
+        <figcaption><h2>Commemorative Ornament</h2><p>A small keepsake, ready to give or share.</p></figcaption>
+      </figure>
+
+      <figure>
+        <div class="media"><img src="../assets/boxed-ornament.webp" alt="Crystal glass ornament in a presentation box" loading="lazy" decoding="async"></div>
+        <figcaption><h2>Crystal Glass Ornament</h2><p>Laser-engraved crystal, presented for a special occasion.</p></figcaption>
+      </figure>
+
+      <figure>
+        <div class="media"><img src="../assets/boxed-set.webp" alt="Boxed set of custom keepsakes" loading="lazy" decoding="async"></div>
+        <figcaption><h2>Boxed Keepsake Set</h2><p>Coordinated pieces prepared as a gift or collection.</p></figcaption>
+      </figure>
+
+      <figure>
+        <div class="media"><img src="../assets/halloween-coasters.webp" alt="Custom Halloween-themed coasters" loading="lazy" decoding="async"></div>
+        <figcaption><h2>Halloween Coasters</h2><p>Custom designs for gatherings, celebrations, and memorable weekends.</p></figcaption>
+      </figure>
+
+      <figure>
+        <div class="media"><img src="../assets/sampler.webp" alt="Sampler of custom design and fabrication work" loading="lazy" decoding="async"></div>
+        <figcaption><h2>Design Sampler</h2><p>Exploring designs, materials, and ways to make an idea tangible.</p></figcaption>
+      </figure>
+
+      <figure>
+        <div class="media"><img src="../assets/simple-cork.webp" alt="Custom engraved cork coaster" loading="lazy" decoding="async"></div>
+        <figcaption><h2>Cork Coaster</h2><p>A useful everyday object made personal with a custom design.</p></figcaption>
+      </figure>
+
+      <figure>
+        <div class="media"><video autoplay muted loop playsinline preload="metadata" aria-label="Laser engraving process video"><source src="../assets/engraving-smaller.mp4" type="video/mp4">Your browser does not support embedded video.</video></div>
+        <figcaption><h2>Engraving in Progress</h2><p>A glimpse of the fabrication process.</p></figcaption>
+      </figure>
+
+      <figure>
+        <div class="media"><video autoplay muted loop playsinline preload="metadata" aria-label="Sparkling crystal ornament video"><source src="../assets/ornament-sparkle-smaller.mp4" type="video/mp4">Your browser does not support embedded video.</video></div>
+        <figcaption><h2>Crystal in the Light</h2><p>Light catches the engraved surface of a finished ornament.</p></figcaption>
+      </figure>
+    </div>
+
+    <section class="contact">
+      <h2>Have Something in Mind?</h2>
+      <p>
+        These are examples, not a fixed product list. We create custom designs and
+        small batches for people, places, and occasions. Tell us what you'd like to make:
+        <a href="mailto:contact@lowkeylabs.com">contact@lowkeylabs.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 lowkeylabs LLC &middot;
+      <a href="/made/">made by lowkeylabs</a> &middot;
+      <a href="/">lowkeylabs.com</a>
+    </footer>
+  </main>
+</body>
+</html>
