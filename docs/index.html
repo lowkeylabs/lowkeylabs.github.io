@@ -8,12 +8,11 @@
     content="width=device-width, initial-scale=1.0"
   >
 
-  <title>lowkeylabs LLC</title>
+  <title>lowkeylabs LLC | Creative and engineering practice</title>
 
   <meta
     name="description"
-    content="lowkeylabs LLC provides software engineering,
-             technical consulting, design, and small-batch prototyping services."
+    content="lowkeylabs LLC is a multidisciplinary creative and engineering practice in Richmond, Virginia, connecting art, design, software, materials research and digital fabrication."
   >
 
   <style>
@@ -65,6 +64,20 @@
       color: #666;
     }
 
+    .intro {
+      max-width: 760px;
+      font-size: 1.1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 1.5rem;
+      margin-top: 1.5rem;
+      font-size: 0.95rem;
+    }
+
     .content-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -96,6 +109,11 @@
     a {
       color: inherit;
       text-underline-offset: 0.2em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid #444;
+      outline-offset: 4px;
     }
 
     a:hover {
@@ -132,67 +150,104 @@
 
     <header>
       <h1>lowkeylabs LLC</h1>
-
-      <div class="tagline">
-        Software engineering, design, and small-batch prototyping.
-      </div>
+      <p class="tagline">A multidisciplinary creative and engineering practice.</p>
+      <p class="intro">
+        Based in Richmond, Virginia, we explore the intersection of art, design,
+        engineering, software, and materials. We work across digital and physical
+        media, investigating how ideas become tangible objects, useful tools,
+        and new ways of making.
+      </p>
+      <nav aria-label="Explore lowkeylabs">
+        <a href="https://studio.lowkeylabs.com/">Studio &amp; Notebook</a>
+        <a href="https://github.com/lowkeylabs/lowkey-artifact-builder">Artifact Builder</a>
+        <a href="#products">Products &amp; commissions</a>
+        <a href="/catalog/">Selected work</a>
+        <a href="#contact">Get in touch</a>
+      </nav>
     </header>
 
     <div class="content-grid">
 
       <section>
-        <h2>About</h2>
-
+        <h2>Art &amp; Design</h2>
         <p>
-          lowkeylabs LLC is a Richmond, Virginia technology and design
-          company focused on software engineering, technical problem
-          solving, digital fabrication, and small-batch prototyping.
-          We turn ideas into working software and physical objects.
+          We explore visual expression through photography, computational
+          design, geometry, light, texture, and form. Our work moves between
+          digital images, physical materials, and objects that preserve memories
+          of people, places, and experiences.
+        </p>
+        <p><a href="https://studio.lowkeylabs.com/capabilities/">Explore creative capabilities</a></p>
+      </section>
+
+      <section>
+        <h2>Engineering &amp; Software</h2>
+        <p>
+          We develop software and systems to connect creative intent with
+          practical realization. An ongoing project, Artifact Builder,
+          turns source artwork into reusable designs and manufacturing assets
+          for two- and three-dimensional fabrication.
+        </p>
+        <p><a href="https://github.com/lowkeylabs/lowkey-artifact-builder">Explore Artifact Builder on GitHub</a></p>
+      </section>
+
+      <section>
+        <h2>Materials &amp; Fabrication</h2>
+        <p>
+          We investigate how materials respond to energy and fabrication
+          processes. Laser engraving and cutting, additive manufacturing,
+          woodworking, and surface finishing let us translate designs into
+          physical objects, prototypes, and experimental pieces.
+          The choice of process follows the question or design, not the machine.
+        </p>
+        <p><a href="https://studio.lowkeylabs.com/capabilities/equipment.html">Explore Studio equipment</a></p>
+      </section>
+
+      <section>
+        <h2>Research &amp; Education</h2>
+        <p>
+          The <a href="https://studio.lowkeylabs.com/">lowkeylabs Studio</a> is
+          our working laboratory. Its public Notebook documents experiments,
+          creative work, observations, methods, and unresolved questions.
+          Sharing the process is part of the practice.
+        </p>
+        <p><a href="https://studio.lowkeylabs.com/notebook/">Read the Studio Notebook</a></p>
+      </section>
+
+      <section id="products">
+        <h2>Products &amp; Commissions</h2>
+        <p>
+          The practice also creates products for sale and undertakes custom
+          work. Examples include crystal ornaments, coasters, architectural
+          keepsakes, engraved maps, and personalized objects for individuals,
+          businesses, and community organizations.
+          We welcome inquiries about one-of-a-kind pieces and small-batch projects.
+        </p>
+        <p>
+          <a href="/catalog/">View selected work</a> &middot;
+          <a href="/homes/">Architectural keepsakes</a> &middot;
+          <a href="/ornaments/">Ornaments</a>
         </p>
       </section>
 
-      <section>
-        <h2>Software &amp; Consulting</h2>
-
-        <ul>
-          <li>Software architecture and development</li>
-          <li>Python application development</li>
-          <li>Data engineering and analysis</li>
-          <li>Technical consulting</li>
-          <li>Rapid software prototyping</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Design &amp; Prototyping</h2>
-
-        <ul>
-          <li>Custom design and small-batch fabrication</li>
-          <li>3D printing</li>
-          <li>Laser cutting and engraving</li>
-          <li>Direct-to-surface printing</li>
-          <li>Rapid physical prototyping</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Contact</h2>
-
+      <section id="contact">
+        <h2>Get in Touch</h2>
         <p>
-          Have a software, design, or prototyping project in mind?
-          Contact us at
-          <a href="mailto:contact@lowkeylabs.com">
-            contact@lowkeylabs.com
-          </a>.
+          We welcome conversations with artists, makers, engineers, educators,
+          researchers, and people interested in commissioning something personal
+          or developing an idea.
         </p>
-
-        <p>Richmond, Virginia</p>
+        <p>
+          <a href="mailto:contact@lowkeylabs.com">contact@lowkeylabs.com</a><br>
+          Richmond, Virginia
+        </p>
+        <p>Projects and Studio visits are by arrangement. The Studio is not a public walk-in facility.</p>
       </section>
 
     </div>
 
     <footer>
-      &copy; 2026 lowkeylabs LLC
+      &copy; 2026 lowkeylabs LLC &middot;
+      <a href="/made/">made by lowkeylabs</a>
     </footer>
 
   </main>
