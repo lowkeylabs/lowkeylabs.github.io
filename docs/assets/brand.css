@@ -1,0 +1,57 @@
+/* Shared lowkeylabs brand treatment; existing page styles own the layout. */
+.brand-heading {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 2vw, 1.25rem);
+}
+
+.brand-heading h1 {
+  min-width: 0;
+}
+
+.brand-heading .brand-mark {
+  width: clamp(2.5rem, 7.5vw, 4.5rem);
+  height: auto;
+  flex: none;
+  display: block;
+}
+
+.brand-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.brand-home .brand-mark {
+  display: block;
+  width: 1.75rem;
+  height: auto;
+  flex: none;
+}
+
+.brand-home:hover span {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.brand-home:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (max-width: 650px) {
+  .brand-heading h1 {
+    font-size: clamp(1.75rem, 7.5vw, 3rem);
+    overflow-wrap: anywhere;
+  }
+}
+
+@media print {
+  .brand-home, .brand-heading {
+    color: #000;
+  }
+}
